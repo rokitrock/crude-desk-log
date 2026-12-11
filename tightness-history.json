@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:02:21Z",
+  "updated": "2026-12-11T06:41:31.032Z",
   "points": [
     {
       "t": 1787611349375,
@@ -1232,12 +1232,12 @@
       "hormuzPct": 2.4,
       "hormuzFlow": 2,
       "hormuzBaseline": 85,
-      "fujairahAnchored": 23,
-      "aisDark": 45,
+      "fujairahAnchored": 27,
+      "aisDark": 44,
       "petroline": 4.82,
       "adcop": 0.38,
-      "sts": 1.8,
-      "bypassMbpd": 7,
+      "sts": 1.76,
+      "bypassMbpd": 6.96,
       "bypassIndex": 100,
       "usYoY": 0.37,
       "nonGulf": 0.9,
@@ -1246,8 +1246,8 @@
       "demandVsPreCrisisPct": -4.3,
       "netTightnessMbpd": 0,
       "score": 44,
-      "wti": 81.16,
-      "brent": 89.42
+      "wti": 81.91,
+      "brent": 90.18
     }
   ]
 }
