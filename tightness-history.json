@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:54:18Z",
+  "updated": "2026-12-17T00:54:38Z",
   "points": [
     {
       "t": 1787611349375,
@@ -1256,7 +1256,7 @@
       "hormuzPct": 1.2,
       "hormuzFlow": 1,
       "hormuzBaseline": 85,
-      "fujairahAnchored": 34,
+      "fujairahAnchored": 33,
       "aisDark": 0,
       "petroline": 4.91,
       "adcop": 0.38,
@@ -1269,7 +1269,7 @@
       "demandMbpd": 4.46,
       "demandVsPreCrisisPct": -4.3,
       "netTightnessMbpd": 0,
-      "score": 45,
+      "score": 46,
       "wti": 76.08,
       "brent": 83.17
     }
