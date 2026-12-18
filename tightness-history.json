@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:13:40.611Z",
+  "updated": "2026-12-18T21:54:29Z",
   "points": [
     {
       "t": 1787611349375,
@@ -1256,7 +1256,7 @@
       "hormuzPct": 1.2,
       "hormuzFlow": 1,
       "hormuzBaseline": 85,
-      "fujairahAnchored": 27,
+      "fujairahAnchored": 28,
       "aisDark": 0,
       "petroline": 4.91,
       "adcop": 0.38,
