@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:26:58.710Z",
+  "updated": "2026-12-29T01:04:04Z",
   "points": [
     {
       "t": 1787611349375,
@@ -1293,9 +1293,9 @@
       "demandMbpd": 4.46,
       "demandVsPreCrisisPct": -4.3,
       "netTightnessMbpd": 0,
-      "score": 43,
-      "wti": 80.15,
-      "brent": 88.08
+      "score": 45,
+      "wti": 81.29,
+      "brent": 90.65
     }
   ]
 }
